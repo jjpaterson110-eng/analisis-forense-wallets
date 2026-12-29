@@ -1,0 +1,20 @@
+{
+  "name": "analisis-forense-wallets",
+  "version": "1.0.0",
+  "description": "Análisis forense on-chain de wallets de Solana: clasificación, resultado verificable, saldo, perfil, clústeres y contabilidad de grupo.",
+  "type": "module",
+  "bin": {
+    "forense": "bin/forense.mjs"
+  },
+  "scripts": {
+    "demo": "node demo/ejecutar-demo.mjs",
+    "test": "node --test",
+    "forense": "node bin/forense.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["solana", "blockchain", "forense", "aml", "kyt", "on-chain", "debida-diligencia"],
+  "author": "Juan José Giraldo Aristizabal",
+  "license": "MIT"
+}
